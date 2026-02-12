@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <h2>BTC: <span id="btc">Loading...</span></h2>
+    <h2>ETH: <span id="eth">Loading...</span></h2>
+    <h2>BNB: <span id="bnb">Loading...</span></h2>
+    <h2>XRP: <span id="xrp">Loading...</span></h2>
+    <h2>DOGE: <span id="doge">Loading...</span></h2>
+  </div>
+
+  <div class="container">
+
+    <!-- MENU -->
+    <div class="menu">
+      <h3>MENU</h3>
+      <a href="index.html">Information</a>
+      <a href="games.html">Games</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="buy.html">How to Buy</a>
+      <a href="donations.html">Donation</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+	  <hr style="margin:20px 0; border:1px solid rgba(212,175,55,0.2);">
+
+<button onclick="setTheme('gold')" class="theme-btn">
+  🟡 Gold Theme
+</button>
+
+<button onclick="setTheme('neon')" class="theme-btn">
+  💚 Neon Theme
+</button>
+
+<button onclick="setTheme('purple')" class="theme-btn">
+  💜 Purple Theme
+</button>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+      <h1>📬 Contact Me</h1>
+	  
+	  <!-- SOCIAL LINKS -->
+<div class="social-links">
+
+  <a href="https://www.instagram.com/afandi.ve?igsh=NWZnb3R4bWE0dnFq&utm_source=qr" target="_blank">
+    📷 Instagram: @afandi_ve
+  </a>
+
+  <a href="https://t.me/@Veysel_efendi" target="_blank">
+    ✈️ Telegram: @Veysel_efendi
+  </a>
+
+</div>
+
+      <p>
+        If you want to share feedback about this crypto project,
+        feel free to send a message below.
+      </p>
+
+      <div class="contact-box">
+
+        <label>Your Name:</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>Your Email:</label>
+        <input type="email" placeholder="Enter your email">
+
+        <label>Message:</label>
+        <textarea rows="5" placeholder="Write your message..."></textarea>
+
+        <button onclick="alert('✅ Message sent! (Demo)')">
+          Send Message
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

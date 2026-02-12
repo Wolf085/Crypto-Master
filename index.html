@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Crypto Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <h2>BTC: <span id="btc">Loading...</span></h2>
+    <h2>ETH: <span id="eth">Loading...</span></h2>
+    <h2>BNB: <span id="bnb">Loading...</span></h2>
+    <h2>XRP: <span id="xrp">Loading...</span></h2>
+    <h2>DOGE: <span id="doge">Loading...</span></h2>
+  </div>
+
+  <div class="container">
+
+    <!-- MENU -->
+    <div class="menu">
+      <h3>MENU</h3>
+
+      <a href="index.html" class="active">Information</a>
+      <a href="games.html">Games</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="buy.html">How to Buy</a>
+      <a href="donations.html">Donation</a>
+	  <a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<hr style="margin:20px 0; border:1px solid rgba(212,175,55,0.2);">
+
+<button onclick="setTheme('gold')" class="theme-btn">
+  🟡 Gold Theme
+</button>
+
+<button onclick="setTheme('neon')" class="theme-btn">
+  💚 Neon Theme
+</button>
+
+<button onclick="setTheme('purple')" class="theme-btn">
+  💜 Purple Theme
+</button>
+
+    </div>
+	
+	
+
+    <!-- CONTENT -->
+    <div class="content">
+
+      <h1>💰 Crypto Dashboard</h1>
+      <p>
+        Welcome to my cryptocurrency website project.
+        Here you can learn about crypto, play games, and test your knowledge!
+      </p>
+
+      <!-- CRYPTO CARDS -->
+      <div class="card-box">
+
+        <div class="crypto-card">
+          <h2>Bitcoin</h2>
+          <p>The first and most popular cryptocurrency.</p>
+        </div>
+
+        <div class="crypto-card">
+          <h2>Ethereum</h2>
+          <p>A blockchain platform for smart contracts.</p>
+        </div>
+
+        <div class="crypto-card">
+          <h2>Dogecoin</h2>
+          <p>A meme coin that became very famous.</p>
+        </div>
+
+      </div>
+
+      <!-- NEWS SECTION -->
+      <h2 style="color:#d4af37; margin-top:50px;">
+        📰 Latest Crypto News
+      </h2>
+
+      <div class="news-box">
+
+        <div class="news-card">
+          <h3>Bitcoin breaks new resistance 🚀</h3>
+          <p>BTC is showing strong bullish momentum this week.</p>
+        </div>
+
+        <div class="news-card">
+          <h3>Ethereum upgrade coming soon ⚡</h3>
+          <p>Developers announce a new scalability update.</p>
+        </div>
+
+        <div class="news-card">
+          <h3>Dogecoin hype returns 🐕</h3>
+          <p>Meme coins are trending again among investors.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>

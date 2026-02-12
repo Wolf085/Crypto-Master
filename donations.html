@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Donation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <h2>BTC: <span id="btc">Loading...</span></h2>
+    <h2>ETH: <span id="eth">Loading...</span></h2>
+    <h2>BNB: <span id="bnb">Loading...</span></h2>
+    <h2>XRP: <span id="xrp">Loading...</span></h2>
+    <h2>DOGE: <span id="doge">Loading...</span></h2>
+  </div>
+
+  <div class="container">
+
+    <!-- MENU -->
+    <div class="menu">
+      <h3>MENU</h3>
+      <a href="index.html">Information</a>
+      <a href="games.html">Games</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="buy.html">How to Buy</a>
+      <a href="donations.html" class="active" >Donation</a>
+	  <a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<hr style="margin:20px 0; border:1px solid rgba(212,175,55,0.2);">
+
+<button onclick="setTheme('gold')" class="theme-btn">
+  🟡 Gold Theme
+</button>
+
+<button onclick="setTheme('neon')" class="theme-btn">
+  💚 Neon Theme
+</button>
+
+<button onclick="setTheme('purple')" class="theme-btn">
+  💜 Purple Theme
+</button>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+      <h1>💰 Support This Project</h1>
+      <p>If you like this crypto website, you can support it with a donation.</p>
+
+      <h3>Bitcoin Address:</h3>
+
+      <p id="btcAddress">
+        bc1qjsempy9dn6tjw7kkpsndw2kvr68ud93zkj5w55
+      </p>
+
+      <button onclick="copyAddress()">Copy Address</button>
+
+      <p id="copyMsg"></p>
+
+      <p style="margin-top:20px; font-size:14px;">
+        ⚠️ This is a demo donation page for a school project.
+      </p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
